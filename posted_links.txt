@@ -3898,3 +3898,6 @@ https://cryptopotato.com/tom-lee-buys-6944-bitmine-shares-in-first-open-market-p
 https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto
 https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 https://cryptopotato.com/nexo-responds-to-quantum-fears-with-new-bitcoin-bunker-mode/
+https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+https://cryptopotato.com/kobeissi-says-bitcoin-isnt-dead-after-the-quantum-sell-off-but-wont-call-a-bottom/
