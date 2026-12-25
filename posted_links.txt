@@ -4476,3 +4476,5 @@ https://decrypt.co/385405/10-most-hyped-crypto-projects-2026
 https://cryptopotato.com/bitcoins-christmas-comeback-coinbase-security-breach-xrps-quantum-push-weekly-recap/
 https://cryptopotato.com/ethereum-price-prediction-will-another-1-6k-rejection-send-eth-crashing-to-1-3k/
 https://cryptopotato.com/can-vvv-break-its-record-arthur-hayes-keeps-buying-but-a-sell-signal-flashes/
+https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+https://cryptopotato.com/walletconnect-suffers-security-breach-what-happened-and-should-users-be-worried/
