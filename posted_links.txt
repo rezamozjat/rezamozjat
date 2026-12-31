@@ -4635,3 +4635,9 @@ https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai
 https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals
 https://cryptopotato.com/21shares-pulls-the-plug-on-three-more-crypto-etfs-with-combined-16-14-million-aum/
 https://cryptopotato.com/navers-big-crypto-ambition-hits-a-wall-as-south-korea-rejects-11-3-billion-dunamu-takeover/
+https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show
+https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out
+https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+https://cryptopotato.com/this-is-whats-happening-inside-the-push-for-faster-xrpl-transactions/
+https://cryptopotato.com/bitcoin-reclaims-51k-after-waystone-compromise-but-is-the-security-threat-really-over/
